@@ -1,0 +1,34 @@
+:root {
+    color-scheme: dark;
+    font: 17px/1.6 -apple-system, system-ui, sans-serif;
+    color: #eef5ff;
+    background: #0c111b;
+}
+* { box-sizing: border-box }
+body { margin: 0 auto; max-width: 46rem; padding: 0 1.3rem }
+header, footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    padding-block: 1.5rem;
+    font-size: .92rem;
+}
+header { border-bottom: 1px solid #293754 }
+footer { border-top: 1px solid #293754; margin-top: 3rem }
+.brand { display: flex; align-items: center; gap: .7rem; font-size: 1.1rem; font-weight: 650; color: white; text-decoration: none }
+.wave { display: flex; gap: 3px; align-items: center; transform: rotate(12deg) }
+.wave i { width: 4px; height: 12px; background: #65afff; border-radius: 2px }
+.wave i:nth-child(2) { height: 22px }
+.wave i:nth-child(3) { height: 31px }
+.wave i:nth-child(4) { height: 18px }
+.wave i:nth-child(5) { height: 26px }
+a { color: #80bcff; text-underline-offset: .2em; overflow-wrap: anywhere }
+a:focus-visible { outline: 3px solid #cce3ff; outline-offset: 4px }
+h1, h2 { line-height: 1.18; letter-spacing: -.025em; overflow-wrap: anywhere; text-wrap: balance }
+h1 { margin: 2.4rem 0 1rem; font-size: clamp(1.65rem,6.6vw,2.4rem) }
+h2 { font-size: 1.28rem; margin-top: 2rem }
+p { color: #c3cee2; margin-block: .8rem }
+.contact { padding: .7rem 1rem; background: #2161cf; color: white; border-radius: .75rem; text-decoration: none; display: inline-block; font-weight: 600 }
+@media print { :root, p, a, .brand, .contact { color: black; background: white } }
